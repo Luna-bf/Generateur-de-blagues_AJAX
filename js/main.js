@@ -46,7 +46,7 @@ function getAJoke() {
                     }
                 })
 
-                console.log(jokesArray); // Renvoie toutes les blagues du type sélectionné
+                // console.log(jokesArray); // Renvoie toutes les blagues du type sélectionné
 
                 // Je fais ça en dehors de la boucle sinon la blague aléatoire sera générée plusieurs fois
 
@@ -67,8 +67,8 @@ function getAJoke() {
                 */
                 elements.jokePara.textContent = JSON.stringify(randomJoke.joke);
 
-                console.log(randomJoke);
-                console.log(elements.jokePara);
+                // console.log(randomJoke);
+                // console.log(elements.jokePara);
 
                 elements.getAnswerBtn.classList.remove('d-none'); //Quand la question est affichée, je retire la propriété "display: 'none'" du bouton affichant la réponse
 
